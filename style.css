@@ -1,0 +1,84 @@
+
+/* General styling */
+body {
+    font-family: Georgia, serif;
+    margin: 10px;
+    background-color: white;
+    color: black;
+    font-size: 12px;
+}
+
+/* Header */
+header {
+    background-color: yellow;
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Three-column layout */
+.container {
+    display: grid;
+    grid-template-columns: 15% 70% 15%;
+    gap: 5px;
+}
+
+/* Left menu */
+.menu {
+    border-right: 2px solid green;
+    padding-right: 5px;
+}
+
+.menu h2 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.menu ul {
+    padding-left: 15px;
+}
+
+/* Main blog section */
+main {
+    padding-left: 5px;
+}
+
+main h2 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+main p {
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+/* Right sidebar */
+.last-posts {
+    border: 2px dotted green;
+    padding: 5px;
+    height: fit-content;
+    text-align: center;
+}
+
+.last-posts h2 {
+    font-size: 16px;
+}
+
+.last-posts ul {
+    padding-left: 15px;
+    text-align: left;
+    font-size: 11px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 11px;
+}
